@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Juicy — Fresh Drinks</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ───────── HERO SECTION ───────── -->
+  <section id="home" class="hero-wrapper">
+    <div class="hero-card">
+
+      <!-- Navbar -->
+      <nav class="navbar">
+        <span class="brand">Juicy</span>
+        <ul class="nav-links">
+          <li><a href="#home">Flavour</a></li>
+          <li><a href="#breezy">Drink</a></li>
+          <li><a href="#lemonade">Fruit</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-icons">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M6 20v-1a6 6 0 0 1 12 0v1"/></svg>
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        </div>
+      </nav>
+
+      <!-- Hero Content -->
+      <div class="hero-content">
+        <div class="hero-left">
+          <h1 class="hero-title">JUICY</h1>
+          <p class="hero-tagline">Ready love</p>
+          <p class="hero-desc">Discover a world of vibrant flavours with our premium juice selection. We Drink &amp; Juicy we believe in the power of nature's finest ingredients to keep you…</p>
+          <button class="btn-see-more">See More</button>
+        </div>
+
+        <div class="hero-right">
+          <div class="volume-buttons">
+            <button class="vol-btn active">500<br/><span>ml</span></button>
+            <button class="vol-btn">100<br/><span>ml</span></button>
+            <button class="vol-btn">125<br/><span>ml</span></button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Down -->
+      <button class="scroll-down-btn" onclick="document.getElementById('breezy').scrollIntoView({behavior:'smooth'})">
+        Scroll<br/>Down
+      </button>
+
+    </div>
+  </section>
+
+  <!-- ───────── BREEZY SECTION ───────── -->
+  <section id="breezy" class="product-wrapper breezy-bg">
+    <div class="product-card reveal">
+
+      <div class="split-bg">
+        <div class="split-left breezy-left"></div>
+        <div class="split-right breezy-right"></div>
+      </div>
+
+      <div class="product-inner">
+        <h2 class="product-title breezy-title">BREEZY</h2>
+
+        <div class="can-container">
+          <img src="assets/breezy-can.png" />
+        </div>
+
+        <div class="product-info">
+          <p class="product-desc">Strawberry juice is a sweet and refreshing drink rich in vitamins and antioxidants.<br/>It helps boost immunity, improve skin health, and keep you feeling fresh and energized.</p>
+          <div class="product-actions">
+            <button class="btn-back" onclick="document.getElementById('home').scrollIntoView({behavior:'smooth'})">Back</button>
+            <button class="btn-order">Order</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ───────── LEMONADE SECTION ───────── -->
+  <section id="lemonade" class="product-wrapper lemonade-bg">
+    <div class="product-card reveal">
+
+      <div class="split-bg">
+        <div class="split-left lemonade-left"></div>
+        <div class="split-right lemonade-right"></div>
+      </div>
+
+      <div class="product-inner">
+        <h2 class="product-title lemonade-title">Lemonade</h2>
+
+        <div class="can-container">
+          <img src="assets/lemonade-can.png" />
+        </div>
+
+        <div class="product-info">
+          <p class="product-desc">Lemon juice is a refreshing drink rich in vitamin C that helps keep the body healthy.<br/>It aids digestion, boosts immunity, and is perfect for staying cool on hot days.</p>
+          <div class="product-actions">
+            <button class="btn-back" onclick="document.getElementById('breezy').scrollIntoView({behavior:'smooth'})">Back</button>
+            <button class="btn-order lemon-order">Order</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ───────── ABOUT / CONTACT (anchor targets) ───────── -->
+  <section id="about"></section>
+  <section id="contact"></section>
+
+  <script src="script.js"></script>
+</body>
+</html>
